@@ -1,0 +1,354 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SEISMOLAB Backend",
+    "description": "Análisis elástico SDOF de registros observados. Uso experimental local.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/records": {
+      "get": {
+        "summary": "List Records",
+        "operationId": "list_records_records_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/analyze": {
+      "post": {
+        "summary": "Analyze",
+        "operationId": "analyze_analyze_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Analysis"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/demo": {
+      "post": {
+        "summary": "Demo",
+        "operationId": "demo_demo_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DemoOptions",
+                "default": {
+                  "record_id": "SULLANA2021:20210445_20210730_171018_SULL_PE",
+                  "channel": "E",
+                  "include_trace": false,
+                  "spectrum": true
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/documents/analyze": {
+      "post": {
+        "summary": "Documents Analyze",
+        "operationId": "documents_analyze_documents_analyze_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_documents_analyze_documents_analyze_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Analysis": {
+        "properties": {
+          "model": {
+            "$ref": "#/components/schemas/Model"
+          },
+          "record_id": {
+            "type": "string",
+            "title": "Record Id",
+            "default": "SULLANA2021:20210445_20210730_171018_SULL_PE"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "Z",
+              "N",
+              "E",
+              "recorded"
+            ],
+            "title": "Channel",
+            "default": "E"
+          },
+          "include_trace": {
+            "type": "boolean",
+            "title": "Include Trace",
+            "default": false
+          },
+          "spectrum": {
+            "type": "boolean",
+            "title": "Spectrum",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "model"
+        ],
+        "title": "Analysis"
+      },
+      "Body_documents_analyze_documents_analyze_post": {
+        "properties": {
+          "files": {
+            "items": {
+              "type": "string",
+              "format": "binary"
+            },
+            "type": "array",
+            "title": "Files"
+          },
+          "record_id": {
+            "type": "string",
+            "title": "Record Id",
+            "default": "SULLANA2021:20210445_20210730_171018_SULL_PE"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "Z",
+              "N",
+              "E",
+              "recorded"
+            ],
+            "title": "Channel",
+            "default": "E"
+          },
+          "include_trace": {
+            "type": "boolean",
+            "title": "Include Trace",
+            "default": false
+          },
+          "spectrum": {
+            "type": "boolean",
+            "title": "Spectrum",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "files"
+        ],
+        "title": "Body_documents_analyze_documents_analyze_post"
+      },
+      "DemoOptions": {
+        "properties": {
+          "record_id": {
+            "type": "string",
+            "title": "Record Id",
+            "default": "SULLANA2021:20210445_20210730_171018_SULL_PE"
+          },
+          "channel": {
+            "type": "string",
+            "enum": [
+              "Z",
+              "N",
+              "E",
+              "recorded"
+            ],
+            "title": "Channel",
+            "default": "E"
+          },
+          "include_trace": {
+            "type": "boolean",
+            "title": "Include Trace",
+            "default": false
+          },
+          "spectrum": {
+            "type": "boolean",
+            "title": "Spectrum",
+            "default": true
+          }
+        },
+        "type": "object",
+        "title": "DemoOptions"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Model": {
+        "properties": {
+          "period_s": {
+            "type": "number",
+            "maximum": 5.0,
+            "minimum": 0.1,
+            "title": "Period S"
+          },
+          "effective_mass_kg": {
+            "type": "number",
+            "maximum": 10000000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Effective Mass Kg"
+          },
+          "damping_ratio": {
+            "type": "number",
+            "maximum": 0.3,
+            "minimum": 0.0,
+            "title": "Damping Ratio"
+          }
+        },
+        "type": "object",
+        "required": [
+          "period_s",
+          "effective_mass_kg",
+          "damping_ratio"
+        ],
+        "title": "Model"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

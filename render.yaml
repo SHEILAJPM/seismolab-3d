@@ -1,0 +1,42 @@
+# Blueprint de Render: crea el backend (FastAPI) y el frontend (sitio estático).
+# En Render: New → Blueprint → elige este repositorio. Las variables con «sync: false» se piden al crear el Blueprint.
+services:
+  - type: web
+    name: seismolab-api
+    runtime: python
+    rootDir: SEISMOLAB_backend_v1
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: PYTHONUTF8
+        value: "1"
+      # URL pública del frontend, p. ej. https://seismolab-web.onrender.com (sin barra final)
+      - key: SEISMOLAB_CORS
+        sync: false
+      # Opcional: activa la IA. Se guarda como secreto en Render, nunca en el repositorio.
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      # Tope diario de usos de IA para todo el servidor (protege el crédito al ser público).
+      - key: SEISMOLAB_AI_DAILY_LIMIT
+        value: "30"
+
+  - type: web
+    name: seismolab-web
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # URL pública del backend, p. ej. https://seismolab-api.onrender.com (sin barra final)
+      - key: VITE_API_URL
+        sync: false
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

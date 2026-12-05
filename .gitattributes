@@ -1,0 +1,6 @@
+# Binarios y datos: se guardan byte a byte (sin conversión de fin de línea)
+*.pdf binary
+*.png binary
+*.jpg binary
+SEISMOLAB_backend_v1/data/** -text
+SEISMOLAB_backend_v1/demo/** -text

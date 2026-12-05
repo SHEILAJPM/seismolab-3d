@@ -1,0 +1,23 @@
+test_conflicting_documents (test_backend.BackendTests.test_conflicting_documents) ... ok
+test_csv_only (test_backend.BackendTests.test_csv_only) ... ok
+test_extraction_without_reference (test_backend.BackendTests.test_extraction_without_reference) ... ok
+test_full_demo_matches_reference (test_backend.BackendTests.test_full_demo_matches_reference) ... ok
+test_health_and_inventory (test_backend.BackendTests.test_health_and_inventory) ... ok
+test_historical_response_independent_solver (test_backend.BackendTests.test_historical_response_independent_solver) ... ok
+test_input_changes_response (test_backend.BackendTests.test_input_changes_response) ... ok
+test_invalid_pdf (test_backend.BackendTests.test_invalid_pdf) ... invalid pdf header: b'not p'
+EOF marker not found
+EOF marker not found
+ok
+test_invalid_record_or_channel (test_backend.BackendTests.test_invalid_record_or_channel) ... ok
+test_missing_parameters (test_backend.BackendTests.test_missing_parameters) ... ok
+test_openapi (test_backend.BackendTests.test_openapi) ... ok
+test_pdf_only (test_backend.BackendTests.test_pdf_only) ... ok
+test_spectrum (test_backend.BackendTests.test_spectrum) ... ok
+test_upload_integration (test_backend.BackendTests.test_upload_integration) ... ok
+test_wrong_unit (test_backend.BackendTests.test_wrong_unit) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.502s
+
+OK

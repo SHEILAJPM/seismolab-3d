@@ -1,0 +1,16 @@
+{
+  "period_s": 0.508320369231526,
+  "damping_ratio": 0.05,
+  "sd_cm": 0.817682155207952,
+  "psa_g": 0.12739387713242373,
+  "sa_absolute_g": 0.1281932775013062,
+  "equivalent_base_shear_kN": 119.07863556109251,
+  "event": "Sullana 2021-07-30",
+  "station": "SULL",
+  "channel": "E",
+  "samples": 6514,
+  "sample_rate_hz": 100,
+  "structure": "synthetic",
+  "excitation": "observed IGP ACELDAT",
+  "purpose": "descriptive response calculation; not empirical structural validation"
+}

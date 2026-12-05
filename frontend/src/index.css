@@ -1,0 +1,129 @@
+@import 'tailwindcss';
+@import 'maplibre-gl/dist/maplibre-gl.css' layer(base);
+
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+
+  --color-bg: #f3f6f9;
+  --color-ink: #0f1c2b;
+  --color-muted: #56687a;
+  --color-brand: #0d9488;
+  --color-brand-soft: #ccfbf1;
+  --color-ok: #16a34a;
+  --color-caution: #d97706;
+  --color-warning: #ea580c;
+  --color-critical: #dc2626;
+  --color-wave-p: #3b82f6;
+  --color-wave-s: #ef4444;
+
+  --radius-glass: 20px;
+  --shadow-glass: 0 24px 60px -24px rgba(15, 28, 43, 0.28), 0 2px 8px -2px rgba(15, 28, 43, 0.06);
+  --shadow-lift: 0 30px 70px -24px rgba(15, 28, 43, 0.34), 0 4px 12px -4px rgba(15, 28, 43, 0.08);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  backdrop-filter: blur(18px) saturate(1.4);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: var(--radius-glass);
+  box-shadow: var(--shadow-glass);
+}
+
+:focus-visible {
+  outline: 2.5px solid var(--color-brand);
+  outline-offset: 2px;
+  border-radius: 10px;
+}
+
+/* Skeleton con shimmer */
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: #e6ecf1;
+  border-radius: 10px;
+}
+.skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.75), transparent);
+  animation: shimmer 1.4s infinite;
+}
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Punto de estado que late */
+.pulse-dot {
+  position: relative;
+}
+.pulse-dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.35;
+  animation: pulse 1.8s ease-out infinite;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.45;
+  }
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+.scroll-thin {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(15, 28, 43, 0.18) transparent;
+}
+
+input[type='range'] {
+  accent-color: var(--color-brand);
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.7) !important;
+  border-radius: 8px 0 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

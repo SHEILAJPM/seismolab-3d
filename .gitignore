@@ -1,0 +1,11 @@
+# Dependencias y builds
+node_modules/
+frontend/dist/
+.venv/
+__pycache__/
+*.pyc
+
+# Variables locales (no subir claves)
+.env
+.env.*
+!.env.example

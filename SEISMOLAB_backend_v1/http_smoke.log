@@ -1,0 +1,3 @@
+GET /health {'status': 'ok', 'version': '1.0.0', 'records': 94, 'default_record_id': 'SULLANA2021:20210445_20210730_171018_SULL_PE', 'local_only': True}
+POST /demo HTTP 200 {'period_s': 0.50832037, 'damping_ratio': 0.05, 'sd_cm': 0.8176821557978436, 'psa_g': 0.12739387683914238, 'sa_absolute_g': 0.12819327719060974, 'equivalent_base_shear_kN': 119.07863520963477}
+GET /openapi.json HTTP 200

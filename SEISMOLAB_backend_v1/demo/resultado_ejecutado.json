@@ -1,0 +1,479 @@
+{
+  "extraction": {
+    "case_id": "VIV-02",
+    "synthetic": true,
+    "model": {
+      "period_s": 0.50832037,
+      "effective_mass_kg": 94721.3595,
+      "stiffness_N_m": 14472135.955,
+      "damping_ratio": 0.05,
+      "damping_N_s_m": 117082.0393
+    },
+    "extracted": {
+      "period_s": 0.50832037,
+      "effective_mass_kg": 94721.3595,
+      "stiffness_N_m": 14472135.955,
+      "damping_ratio": 0.05,
+      "damping_N_s_m": 117082.0393,
+      "story_mass_1": 50000.0,
+      "story_mass_2": 50000.0,
+      "story_k_1": 20000000.0,
+      "story_k_2": 20000000.0,
+      "plan_width_m": 6.0,
+      "plan_length_m": 8.0,
+      "floor_area_m2": 48.0,
+      "soil_vs30_m_s": 300.0,
+      "concrete_fc_MPa": 21.0,
+      "steel_fy_MPa": 420.0,
+      "concrete_E_MPa": 21500.0,
+      "steel_E_MPa": 200000.0,
+      "number_of_stories": 2.0,
+      "story_height_m": 3.0
+    },
+    "evidence": {
+      "period_s": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Periodo fundamental T1\n0.50832037 s",
+          "value_si": 0.50832037
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 8",
+          "raw": "period_mode_1=0.508320369231526 s",
+          "value_si": 0.508320369231526
+        },
+        {
+          "file": "cálculo modal",
+          "location": "primer modo de M y K",
+          "raw": "eigh(K,M)",
+          "value_si": 0.508320369231526
+        }
+      ],
+      "effective_mass_kg": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Masa modal efectiva M1\n94721.3595 kg",
+          "value_si": 94721.3595
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 10",
+          "raw": "effective_mass_mode_1=94721.35954999579 kg",
+          "value_si": 94721.35954999579
+        },
+        {
+          "file": "cálculo modal",
+          "location": "primer modo de M y K",
+          "raw": "eigh(K,M)",
+          "value_si": 94721.35954999582
+        }
+      ],
+      "stiffness_N_m": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Rigidez equivalente K1\n14472135.9550 N/m",
+          "value_si": 14472135.955
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 12",
+          "raw": "stiffness=14472135.954999577 N/m",
+          "value_si": 14472135.954999577
+        },
+        {
+          "file": "cálculo modal",
+          "location": "primer modo de M y K",
+          "raw": "eigh(K,M)",
+          "value_si": 14472135.954999581
+        },
+        {
+          "file": "derivado",
+          "location": "k=m(2π/T)²",
+          "raw": "",
+          "value_si": 14472135.90360322
+        }
+      ],
+      "damping_ratio": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Amortiguamiento modal\n5 %",
+          "value_si": 0.05
+        },
+        {
+          "file": "04_Especificaciones_tecnicas.pdf",
+          "location": "página 1",
+          "raw": "Amortiguamiento modal\n5 %",
+          "value_si": 0.05
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 13",
+          "raw": "damping_ratio=0.05 ratio",
+          "value_si": 0.05
+        }
+      ],
+      "damping_N_s_m": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Amortiguamiento equivalente C1\n117082.0393 N·s/m",
+          "value_si": 117082.0393
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 14",
+          "raw": "damping_coefficient=117082.03932499368 N*s/m",
+          "value_si": 117082.03932499368
+        },
+        {
+          "file": "derivado",
+          "location": "c=2ζ√(km)",
+          "raw": "",
+          "value_si": 117082.03908619197
+        }
+      ],
+      "story_mass_1": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Masa nivel 1\n50 000 kg",
+          "value_si": 50000.0
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 4",
+          "raw": "mass_story_1=50000 kg",
+          "value_si": 50000.0
+        }
+      ],
+      "story_mass_2": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Masa nivel 2\n50 000 kg",
+          "value_si": 50000.0
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 5",
+          "raw": "mass_story_2=50000 kg",
+          "value_si": 50000.0
+        }
+      ],
+      "story_k_1": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Rigidez entre base y nivel 1\n20 000 000 N/m",
+          "value_si": 20000000.0
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 6",
+          "raw": "story_k_1=20000000 N/m",
+          "value_si": 20000000.0
+        }
+      ],
+      "story_k_2": [
+        {
+          "file": "01_Memoria_calculo.pdf",
+          "location": "página 1",
+          "raw": "Rigidez entre niveles 1 y 2\n20 000 000 N/m",
+          "value_si": 20000000.0
+        },
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 7",
+          "raw": "story_k_2=20000000 N/m",
+          "value_si": 20000000.0
+        }
+      ],
+      "plan_width_m": [
+        {
+          "file": "02_Plano_esquematico.pdf",
+          "location": "página 1",
+          "raw": "planta rectangular 6,00 × 8,00 m",
+          "value_si": 6.0
+        }
+      ],
+      "plan_length_m": [
+        {
+          "file": "02_Plano_esquematico.pdf",
+          "location": "página 1",
+          "raw": "planta rectangular 6,00 × 8,00 m",
+          "value_si": 8.0
+        }
+      ],
+      "floor_area_m2": [
+        {
+          "file": "02_Plano_esquematico.pdf",
+          "location": "página 1",
+          "raw": "Área\npor piso: 48 m²",
+          "value_si": 48.0
+        }
+      ],
+      "soil_vs30_m_s": [
+        {
+          "file": "03_Ficha_geotecnica.pdf",
+          "location": "página 1",
+          "raw": "Vs30 supuesto\n300 m/s",
+          "value_si": 300.0
+        }
+      ],
+      "concrete_fc_MPa": [
+        {
+          "file": "04_Especificaciones_tecnicas.pdf",
+          "location": "página 1",
+          "raw": "Resistencia a compresión del concreto f’c\n21 MPa",
+          "value_si": 21.0
+        }
+      ],
+      "steel_fy_MPa": [
+        {
+          "file": "04_Especificaciones_tecnicas.pdf",
+          "location": "página 1",
+          "raw": "Fluencia nominal del acero fy\n420 MPa",
+          "value_si": 420.0
+        }
+      ],
+      "concrete_E_MPa": [
+        {
+          "file": "04_Especificaciones_tecnicas.pdf",
+          "location": "página 1",
+          "raw": "Módulo elástico del concreto Ec\n21 500 MPa",
+          "value_si": 21500.0
+        }
+      ],
+      "steel_E_MPa": [
+        {
+          "file": "04_Especificaciones_tecnicas.pdf",
+          "location": "página 1",
+          "raw": "Módulo elástico del acero Es\n200 000 MPa",
+          "value_si": 200000.0
+        }
+      ],
+      "number_of_stories": [
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 2",
+          "raw": "number_of_stories=2 -",
+          "value_si": 2.0
+        }
+      ],
+      "story_height_m": [
+        {
+          "file": "05_Tablas_modelo_estilo_ETABS.csv",
+          "location": "fila 3",
+          "raw": "story_height=3 m",
+          "value_si": 3.0
+        }
+      ]
+    },
+    "modal_check": {
+      "period_s": 0.508320369231526,
+      "effective_mass_kg": 94721.35954999582,
+      "stiffness_N_m": 14472135.954999581,
+      "mode_mass_fraction": 0.9472135954999582,
+      "mode_shape_roof_normalized": [
+        0.6180339887498948,
+        1.0
+      ]
+    },
+    "notes": [],
+    "requires_review": true
+  },
+  "analysis": {
+    "model": {
+      "period_s": 0.50832037,
+      "effective_mass_kg": 94721.3595,
+      "damping_ratio": 0.05,
+      "stiffness_N_m": 14472135.90360322,
+      "damping_N_s_m": 117082.03908619197
+    },
+    "record": {
+      "id": "SULLANA2021:20210445_20210730_171018_SULL_PE",
+      "station": "SULL",
+      "name": "Sullana, Piura",
+      "channel": "E",
+      "samples": 6514,
+      "sample_rate_hz": 100.0,
+      "role": "holdout_candidate_observations_only",
+      "source_file": "02_Acelerogramas/IGP_ACELDAT_20210730_Sullana_M6.1/20210445_20210730_171018_SULL_PE.txt",
+      "source": "IGP ACELDAT / archivo histórico IGP"
+    },
+    "ground_motion": {
+      "pga_cm_s2": 164.375768,
+      "pga_g": 0.16761663565029852,
+      "pgv_integrated_cm_s_provisional": 8.589821325,
+      "terminal_velocity_cm_s": 0.018190615000000576,
+      "arias_intensity_m_s": 0.17586660796608033,
+      "duration_5_95_s": 10.322663006331394,
+      "record_duration_s": 65.13
+    },
+    "response": {
+      "period_s": 0.50832037,
+      "damping_ratio": 0.05,
+      "sd_cm": 0.8176821557978436,
+      "psa_g": 0.12739387683914238,
+      "sa_absolute_g": 0.12819327719060974,
+      "equivalent_base_shear_kN": 119.07863520963477
+    },
+    "limitations": [
+      "Respuesta lineal elástica de un grado de libertad, equivalente modal. No es cálculo de desplazamiento por piso ni daño.",
+      "Resultados máximos en instantes muestreados, condiciones iniciales nulas.",
+      "PGV por integración directa, provisional por posibles derivas de línea base.",
+      "Sullana se usa como excitación observada, no para calibrar parámetros."
+    ],
+    "spectrum": [
+      {
+        "period_s": 0.1,
+        "sd_cm": 0.06308636433790824,
+        "psa_g": 0.2539654047480621,
+        "sa_absolute_g": 0.25659801723585185
+      },
+      {
+        "period_s": 0.1185409111477153,
+        "sd_cm": 0.13841590412054647,
+        "psa_g": 0.39654139755234363,
+        "sa_absolute_g": 0.39384565653159953
+      },
+      {
+        "period_s": 0.14051947615730534,
+        "sd_cm": 0.22108808171082275,
+        "psa_g": 0.45074544682418527,
+        "sa_absolute_g": 0.45212911350113666
+      },
+      {
+        "period_s": 0.16657306737686636,
+        "sd_cm": 0.39751968876963406,
+        "psa_g": 0.5767507109038882,
+        "sa_absolute_g": 0.5845494548037814
+      },
+      {
+        "period_s": 0.19745723179523508,
+        "sd_cm": 0.6354377727343082,
+        "psa_g": 0.6560939000492991,
+        "sa_absolute_g": 0.6655559478522914
+      },
+      {
+        "period_s": 0.23406760169712787,
+        "sd_cm": 0.8958856809703718,
+        "psa_g": 0.6582775526291811,
+        "sa_absolute_g": 0.661563347985556
+      },
+      {
+        "period_s": 0.2774658677533806,
+        "sd_cm": 0.5832841067030547,
+        "psa_g": 0.3050001629671004,
+        "sa_absolute_g": 0.3073502529539607
+      },
+      {
+        "period_s": 0.32891056775877214,
+        "sd_cm": 0.770459225308338,
+        "psa_g": 0.2867035470513123,
+        "sa_absolute_g": 0.28713392026196155
+      },
+      {
+        "period_s": 0.389893583882372,
+        "sd_cm": 1.3334058277320546,
+        "psa_g": 0.35310936275979815,
+        "sa_absolute_g": 0.35553594643527214
+      },
+      {
+        "period_s": 0.46218340684064546,
+        "sd_cm": 1.109181863442956,
+        "psa_g": 0.20903216649196354,
+        "sa_absolute_g": 0.21064150188397682
+      },
+      {
+        "period_s": 0.5478764216424531,
+        "sd_cm": 0.829429351220821,
+        "psa_g": 0.11123801738750794,
+        "sa_absolute_g": 0.1119830773991347
+      },
+      {
+        "period_s": 0.6494577021784624,
+        "sd_cm": 0.8154197535806111,
+        "psa_g": 0.07782489544724702,
+        "sa_absolute_g": 0.07854677067055751
+      },
+      {
+        "period_s": 0.7698730776813647,
+        "sd_cm": 1.3184931022401012,
+        "psa_g": 0.0895526945468046,
+        "sa_absolute_g": 0.09058667714392658
+      },
+      {
+        "period_s": 0.9126145609644477,
+        "sd_cm": 1.7728316820704804,
+        "psa_g": 0.08569032262808204,
+        "sa_absolute_g": 0.08671951896070307
+      },
+      {
+        "period_s": 1.0818216158339784,
+        "sd_cm": 2.0823321095138034,
+        "psa_g": 0.0716271625845781,
+        "sa_absolute_g": 0.07209557660887846
+      },
+      {
+        "period_s": 1.282401200402534,
+        "sd_cm": 1.9505182226398103,
+        "psa_g": 0.04774646699509054,
+        "sa_absolute_g": 0.04814214428105516
+      },
+      {
+        "period_s": 1.5201700675264027,
+        "sd_cm": 1.212067963808752,
+        "psa_g": 0.02111454269653961,
+        "sa_absolute_g": 0.021496743295123428
+      },
+      {
+        "period_s": 1.802023449040637,
+        "sd_cm": 1.1211165360879713,
+        "psa_g": 0.013898532388543418,
+        "sa_absolute_g": 0.014074877217890207
+      },
+      {
+        "period_s": 2.136135015588256,
+        "sd_cm": 1.0013320150440386,
+        "psa_g": 0.008834048207861836,
+        "sa_absolute_g": 0.00905797807045035
+      },
+      {
+        "period_s": 2.5321939108237093,
+        "sd_cm": 0.91401103093042,
+        "psa_g": 0.005738476111472777,
+        "sa_absolute_g": 0.005963138568981402
+      },
+      {
+        "period_s": 3.0016857339173897,
+        "sd_cm": 0.8607254054802146,
+        "psa_g": 0.003845680859904207,
+        "sa_absolute_g": 0.004057673847532623
+      },
+      {
+        "period_s": 3.55822561877666,
+        "sd_cm": 0.8280995054951458,
+        "psa_g": 0.0026330228134195757,
+        "sa_absolute_g": 0.0028273529542889066
+      },
+      {
+        "period_s": 4.217953069189285,
+        "sd_cm": 0.8072805625025165,
+        "psa_g": 0.0018266698910099626,
+        "sa_absolute_g": 0.0020016715308242535
+      },
+      {
+        "period_s": 5.0,
+        "sd_cm": 0.7937089794273241,
+        "psa_g": 0.0012780867899297003,
+        "sa_absolute_g": 0.0014361645743932363
+      }
+    ]
+  }
+}

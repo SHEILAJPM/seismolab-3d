@@ -1,0 +1,34 @@
+{
+  "case_id": "VIV-02",
+  "synthetic": true,
+  "model_type": "two_story_shear_building_first_mode_equivalent",
+  "story_masses_kg": [
+    50000,
+    50000
+  ],
+  "story_stiffness_N_m": [
+    20000000,
+    20000000
+  ],
+  "story_heights_m": [
+    3,
+    3
+  ],
+  "plan_dimensions_m": [
+    6,
+    8
+  ],
+  "period_s": 0.508320369231526,
+  "effective_mass_kg": 94721.35954999579,
+  "stiffness_N_m": 14472135.954999577,
+  "damping_ratio": 0.05,
+  "damping_N_s_m": 117082.03932499368,
+  "mode_shape_roof_normalized": [
+    0.6180339887498948,
+    1.0
+  ],
+  "participation_factor": 1.1708203932499368,
+  "soil_vs30_assumed_m_s": 300,
+  "concrete_fc_MPa": 21,
+  "steel_fy_MPa": 420
+}

@@ -1,0 +1,14 @@
+﻿tabla,variable,valor,unidad,origen
+Story Data,number_of_stories,2,-,synthetic
+Story Data,story_height,3,m,synthetic
+Mass Summary,mass_story_1,50000,kg,synthetic
+Mass Summary,mass_story_2,50000,kg,synthetic
+Stiffness,story_k_1,20000000,N/m,synthetic
+Stiffness,story_k_2,20000000,N/m,synthetic
+Modal Periods,period_mode_1,0.508320369231526,s,computed
+Modal Periods,period_mode_2,0.19416110387254665,s,computed
+Modal Participating Mass,effective_mass_mode_1,94721.35954999579,kg,computed
+Modal Participating Mass,mass_ratio_mode_1,0.9472135954999579,ratio,computed
+Equivalent SDOF,stiffness,14472135.954999577,N/m,computed
+Equivalent SDOF,damping_ratio,0.05,ratio,synthetic
+Equivalent SDOF,damping_coefficient,117082.03932499368,N*s/m,computed
